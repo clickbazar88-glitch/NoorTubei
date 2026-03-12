@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "noortube",
+    "slug": "noortube",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": null,
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tbarakah.noortube"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": null,
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.tbarakah.noortube"
+    },
+    "web": {
+      "favicon": null
+    }
+  }
+}
